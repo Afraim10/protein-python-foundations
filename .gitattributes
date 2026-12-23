@@ -1,0 +1,3 @@
+# Notebook files store their output, which outweighs the code in them. Without this
+# line GitHub labels the repository "Jupyter Notebook" instead of Python.
+*.ipynb linguist-detectable=false
