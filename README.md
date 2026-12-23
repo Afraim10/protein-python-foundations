@@ -57,7 +57,7 @@ scenarios and tools — not CS50 assessments, and not the CS50P final project
 
 For the actual research portfolio this feeds into:
 - [`egfr-integrative-proteogenomics`](https://github.com/Afraim10/egfr-integrative-proteogenomics) — the flagship project this
-  foundation feeds into (repository set up; analysis starts with Module 1)
+  foundation feeds into (its README lists which modules are done)
 - [`protein-r-foundations`](https://github.com/Afraim10/protein-r-foundations) — the R equivalent of this repo, same stage of the same roadmap
 
 ## Structure
